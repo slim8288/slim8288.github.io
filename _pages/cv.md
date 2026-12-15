@@ -14,13 +14,13 @@ redirect_from:
 Dissertation: _"Primary producers in the changing polar oceans"_
 * BA Biology with honors, _summa cum laude_, Scripps College, 2018 \
 Dance minor \
-Thesis: _"Assessing loss rates of a develoAdvisorng red tide at the population level"_
+Thesis: _"Assessing loss rates of a developing red tide at the population level"_
 
 ## Research Experience
 * __Jet Propulsion Laboratory, 2026-current__ \
 Postdoctoral Fellow \
 Still taking shape! \
-Advisor: Dr. Michelle Gierach
+Advisor: Dr. Michelle Gierach and Dr. Charles Miller
 
 * __Stanford University, 2025-2026__ \
 Postdoctoral Scholar \
